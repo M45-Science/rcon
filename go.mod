@@ -1,3 +1,3 @@
 module github.com/M45-Science/rcon
 
-go 1.27.3
+go 1.27.5
